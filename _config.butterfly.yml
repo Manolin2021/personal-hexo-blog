@@ -308,11 +308,7 @@ aside:
     enable: true
     content: |
       <div style="line-height:1.9">
-        <p style="margin:0 0 .6em"><b>关于这个站</b><br>这里本该有自我介绍。</p>
-        <p style="margin:0 0 .6em"><b>常用入口</b><br>
-          <a href="https://hexo.io/zh-cn/docs/" target="_blank" rel="noopener">Hexo 文档</a> ·
-          <a href="https://butterfly.js.org/" target="_blank" rel="noopener">Butterfly 文档</a>
-        </p>
+        <p style="margin:0">你好，我是 Manolin，临床医学在读。<br>这里准备放课程笔记、复习资料，和一些没用的思考。</p>
       </div>
   card_recent_post:
     enable: false
