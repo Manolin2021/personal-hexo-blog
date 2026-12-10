@@ -55,8 +55,8 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
-   fas fa-envelope: mailto:manoling@qq.com || Email || '#4a7dbe'
+  fab fa-github: https://github.com/Manolin2021 || Github || '#24292e'
+  fas fa-envelope: mailto:manoling@qq.com || Email || '#4a7dbe'
 
 # --------------------------------------
 # Image Settings
@@ -303,7 +303,7 @@ aside:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/Manolin2021
   card_announcement:
     enable: true
     content: |
