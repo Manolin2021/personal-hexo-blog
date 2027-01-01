@@ -1,0 +1,18 @@
+if (!page.current || page.current === 1) && theme.series && theme.series.enable
+  - const seriesGroups = groupPosts()
+  - const seriesNames = Object.keys(seriesGroups)
+  if seriesNames.length
+    #collections.collections
+      .collection-header
+        i.fas.fa-layer-group
+        span 合集
+      .collection-grid
+        each name in seriesNames
+          .collection-card
+            .collection-title
+              span.collection-name= name
+              span.collection-count= seriesGroups[name].length + ' 篇'
+            ul.collection-list
+              each item in seriesGroups[name]
+                li
+                  a(href=url_for(item.path) title=item.title)= item.title

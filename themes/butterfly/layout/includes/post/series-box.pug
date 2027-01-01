@@ -1,0 +1,14 @@
+if page.series
+  - const seriesGroups2 = groupPosts()
+  - const siblings = (seriesGroups2[page.series] || []).filter(x => x.path !== page.path)
+  .post-series-box
+    .post-series-title
+      i.fas.fa-layer-group
+      span 合集 · #{page.series}
+    if siblings.length
+      ul.post-series-list
+        each item in siblings
+          li
+            a(href=url_for(item.path) title=item.title)= item.title
+    else
+      .post-series-empty 这个合集目前只有这一篇

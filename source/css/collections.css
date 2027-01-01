@@ -1,0 +1,38 @@
+#collections{margin:26px auto 10px;padding:0 4px}
+#collections .collection-header{display:flex;align-items:center;gap:8px;font-size:1.12em;font-weight:700;margin-bottom:14px}
+#collections .collection-header i{color:#49b1f5}
+#collections .collection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+#collections .collection-card{background:var(--card-bg,#fff);border:1px solid rgba(128,128,128,.18);border-radius:12px;padding:14px 16px;transition:transform .2s,box-shadow .2s}
+#collections .collection-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+#collections .collection-title{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-weight:700}
+#collections .collection-count{font-size:.82em;font-weight:400;opacity:.6}
+#collections .collection-list{margin:0;padding-left:18px}
+#collections .collection-list li{margin:5px 0;line-height:1.5;font-size:.94em}
+#collections .collection-list a{text-decoration:none}
+#collections .collection-list a:hover{text-decoration:underline}
+@media (prefers-color-scheme:dark){#collections .collection-card{border-color:rgba(255,255,255,.16)}}
+/* 文章底部合集盒 */
+.post-series-box{margin:18px 0 8px;padding:14px 16px;border-radius:12px;background:var(--card-bg,#fff);border:1px solid rgba(128,128,128,.18)}
+.post-series-title{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:8px}
+.post-series-title i{color:#49b1f5}
+.post-series-list{margin:0;padding-left:18px}
+.post-series-list li{margin:5px 0;line-height:1.5}
+.post-series-list a{text-decoration:none}
+.post-series-list a:hover{text-decoration:underline}
+.post-series-empty{font-size:.9em;opacity:.7}
+@media (prefers-color-scheme:dark){.post-series-box{border-color:rgba(255,255,255,.16)}}
+/* 修正：#collections 是 #content-inner 的直接子元素，默认会被挤成右侧第三栏 */
+#content-inner.layout{flex-wrap:wrap}
+#content-inner.layout #recent-posts{order:1}
+#content-inner.layout #aside-content{order:2}
+#content-inner.layout #collections{order:3;flex:0 0 74%;max-width:74%;margin-top:6px}
+@media (max-width:900px){
+  #content-inner.layout #collections{flex:0 0 100%;max-width:100%}
+}
+/* 首页两篇：等高卡片 */
+#recent-posts .recent-post-items{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+#recent-posts .recent-post-item{width:calc(50% - 8px);margin-bottom:0;display:flex;flex-direction:column}
+#recent-posts .recent-post-item > .recent-post-info{flex:1}
+@media (max-width:768px){
+  #recent-posts .recent-post-item{width:100%}
+}
